@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📘 Manual del Desarrollador — Sistema de Reservas Complejo Deportivo
 
 > Para el equipo que continúa con las iteraciones.
@@ -236,3 +237,6 @@ npm install   # Reinstalar dependencias
 **Autenticación:** JWT (JSON Web Token) — el token se guarda en `localStorage` y se envía en cada petición con el header `Authorization: Bearer <token>`.
 
 ---
+=======
+# Sistema-Reservas-Reportes_16
+>>>>>>> origin/main
